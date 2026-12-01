@@ -1,0 +1,33 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/glass_panel" android:padding="1dp">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/widget_wallpaper" android:scaleType="centerCrop"
+        android:alpha="0.60"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="12dp"
+        android:background="#66101012">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/day_title" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="ПОНЕДЕЛЬНИК · 9И" android:textColor="#FFF4F1F1"
+                android:textStyle="bold" android:textSize="13sp"/>
+            <TextView android:id="@+id/date_title" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="SCHOOL"
+                android:textColor="#D9E58A8A" android:textSize="10sp"/>
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginTop="6dp" android:layout_marginBottom="6dp"
+            android:background="#55FFFFFF"/>
+        <TextView android:id="@+id/lesson_one" android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1" android:text="1  Физ-ра"
+            android:textColor="#FFFFFFFF" android:textSize="12sp" android:gravity="center_vertical"/>
+        <TextView android:id="@+id/lesson_two" android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1" android:text="2  Математика · 323"
+            android:textColor="#FFFFFFFF" android:textSize="12sp" android:gravity="center_vertical"/>
+        <TextView android:id="@+id/lesson_three" android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1" android:text="3  Искусство · 240"
+            android:textColor="#FFFFFFFF" android:textSize="12sp" android:gravity="center_vertical"/>
+    </LinearLayout>
+</FrameLayout>
